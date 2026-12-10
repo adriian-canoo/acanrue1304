@@ -52,17 +52,13 @@ Me gusta aprender, experimentar y convertir ideas en proyectos. Mi objetivo es s
 
 <img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
 
-<br/>
-
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/phpMyAdmin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white" /> <img src="https://img.shields.io/badge/Relational_Databases-5C4B8A?style=for-the-badge" /> <img src="https://img.shields.io/badge/Database_Design-7B2FF7?style=for-the-badge" />
-
 ### 🛠️ HERRAMIENTAS
 
 <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,wordpress&theme=dark" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/XAMPP-FF6C2C?style=for-the-badge&logo=xampp&logoColor=white" /> <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" /> <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
+<img src="https://img.shields.io/badge/XAMPP-FF6C2C?style=for-the-badge&logo=xampp&logoColor=white" />
 
 </div>
 
@@ -214,17 +210,13 @@ Diseñando estructuras relacionales, gestionando datos y practicando consultas S
 
 ## ✦ 06 · MI ACTIVIDAD EN GITHUB ✦
 
-<sub>Mi evolución, mis proyectos y lo que voy construyendo en el camino.</sub>
+<sub>Un vistazo a mis estadísticas y lenguajes más utilizados.</sub>
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=9B5DE5&text_color=FFFFFF&ring_color=8A2BE2&locale=es" height="170" />
+<img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=9B5DE5&text_color=FFFFFF&locale=es" width="49%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=FFFFFF&locale=es" height="170" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=TU_USUARIO&hide_border=true&background=0D1117&ring=C084FC&fire=9B5DE5&currStreakLabel=C084FC&sideLabels=FFFFFF&dates=AAAAAA" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=FFFFFF&locale=es" width="41%" />
 
 </div>
 
