@@ -1,14 +1,14 @@
- <div align="center">
+# 👨‍💻 ADRIÁN CANO RUEDA
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:12002F,50:6A00F5,100:C084FC&text=ADRIÁN%20CANO%20RUEDA&fontSize=43&fontColor=FFFFFF&stroke=B57BFF&strokeWidth=1&animation=fadeIn&desc=ESTUDIANTE%20DE%20DESARROLLO%20DE%20APLICACIONES%20WEB&descSize=14&descAlignY=65" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=C084FC&center=true&vCenter=true&width=650&lines=Bienvenido+a+mi+perfil+%F0%9F%91%8B;Desarrollo+Web+%7C+Programaci%C3%B3n;Aprendiendo+y+creciendo+cada+d%C3%ADa" />
 
-<br/>
-
-<img src="https://img.shields.io/badge/🎓_DAW-Estudiante-7B2FF7?style=for-the-badge&labelColor=171329" />
-<img src="https://img.shields.io/badge/💻_SMR-Formación-9B5DE5?style=for-the-badge&labelColor=171329" />
-<img src="https://img.shields.io/badge/🚀_STATUS-Aprendiendo-C084FC?style=for-the-badge&labelColor=171329" />
+<img src="https://img.shields.io/badge/DAW-Estudiante-7B2FF7?style=for-the-badge&labelColor=171329" />
+<img src="https://img.shields.io/badge/SMR-Formación-9B5DE5?style=for-the-badge&labelColor=171329" />
+<img src="https://img.shields.io/badge/STATUS-Aprendiendo-C084FC?style=for-the-badge&labelColor=171329" />
 
 </div>
 
@@ -44,11 +44,11 @@ Me gusta aprender, experimentar y convertir ideas en proyectos. Mi objetivo es s
 
 ### 🎨 FRONTEND
 
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,angular,bootstrap&theme=dark" />
 
 ### ⚙️ BACKEND
 
-<img src="https://skillicons.dev/icons?i=php,laravel,java&theme=dark" />
+<img src="https://skillicons.dev/icons?i=php,laravel,java,nodejs&theme=dark" />
 
 ### 🗄️ BASES DE DATOS
 
@@ -62,8 +62,6 @@ Me gusta aprender, experimentar y convertir ideas en proyectos. Mi objetivo es s
 
 <img src="https://img.shields.io/badge/XAMPP-FF6C2C?style=for-the-badge&logo=xampp&logoColor=white" />
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Cloud_Computing-4285F4?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Edge_Computing-7B2FF7?style=for-the-badge" />
 
 </div>
 
@@ -77,11 +75,7 @@ Me gusta aprender, experimentar y convertir ideas en proyectos. Mi objetivo es s
 
 <table>
 <tr>
-<td width="65">
-
-🎓
-
-</td>
+<td width="65">🎓</td>
 <td>
 
 **GRADO SUPERIOR · DESARROLLO DE APLICACIONES WEB**
@@ -93,11 +87,7 @@ Desarrollo frontend y backend, programación, bases de datos y aplicaciones web.
 </td>
 </tr>
 <tr>
-<td>
-
-💻
-
-</td>
+<td>💻</td>
 <td>
 
 **GRADO MEDIO · SISTEMAS MICROINFORMÁTICOS Y REDES**
@@ -163,7 +153,7 @@ Diseñando estructuras y practicando consultas SQL.
 
 ---
 
- <div align="center">
+<div align="center">
 
 ## ✦ MIRANDO AL FUTURO ✦
 
@@ -204,16 +194,6 @@ Diseñando estructuras y practicando consultas SQL.
 ---
 
 <div align="center">
-
-## ✦ MI ACTIVIDAD EN GITHUB ✦
-
-<img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=9B5DE5&text_color=FFFFFF&locale=es" height="170" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=FFFFFF&locale=es" height="170" />
-
-<img src="https://streak-stats.demolab.com?user=TU_USUARIO&hide_border=true&background=0D1117&ring=C084FC&fire=9B5DE5&currStreakLabel=C084FC&sideLabels=FFFFFF&dates=AAAAAA" />
-
-<br/>
 
 ### 💜 CADA PROYECTO ES UNA NUEVA OPORTUNIDAD PARA APRENDER.
 
