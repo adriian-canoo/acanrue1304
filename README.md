@@ -165,39 +165,65 @@ Diseñando estructuras y practicando consultas SQL.
 
 <div align="center">
 
-## ✦ MIRANDO AL FUTURO ✦
+## ✦ 05 · MÁS ALLÁ DEL DESARROLLO WEB
 
-*Hay mucho más por descubrir.*
-
-<br/>
-
-<img src="https://img.shields.io/badge/🔐_CIBERSEGURIDAD-000000?style=for-the-badge&labelColor=6A00F5" />
-
-Seguridad informática, redes, protección de sistemas y hacking ético.
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/🤖_INTELIGENCIA_ARTIFICIAL-000000?style=for-the-badge&labelColor=8A2BE2" />
-
-Inteligencia artificial, Machine Learning y nuevas aplicaciones tecnológicas.
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/📊_BIG_DATA-000000?style=for-the-badge&labelColor=B57BFF" />
-
-Análisis de datos y procesamiento de grandes volúmenes de información.
+*La tecnología no tiene límites. Estas son algunas de las áreas que me gustaría explorar en el futuro.*
 
 </div>
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+<img src="https://img.shields.io/badge/01-7B2FF7?style=for-the-badge&labelColor=171329" />
+
+### 🔐
+
+**CIBERSEGURIDAD**
+
+<sub>Seguridad informática, redes, protección de sistemas y hacking ético.</sub>
+
+</td>
+<td align="center" width="33%">
+
+<img src="https://img.shields.io/badge/02-9B5DE5?style=for-the-badge&labelColor=171329" />
+
+### 🤖
+
+**INTELIGENCIA ARTIFICIAL**
+
+<sub>Machine Learning, automatización y desarrollo de tecnologías inteligentes.</sub>
+
+</td>
+<td align="center" width="33%">
+
+<img src="https://img.shields.io/badge/03-C084FC?style=for-the-badge&labelColor=171329" />
+
+### 📊
+
+**BIG DATA**
+
+<sub>Análisis de datos, procesamiento de información y descubrimiento de patrones.</sub>
+
+</td>
+</tr>
+</table>
 
 ---
 
 <div align="center">
 
-## ✦ GITHUB ACTIVITY ✦
+## ✦ 06 · MI ACTIVIDAD EN GITHUB ✦
+
+<sub>Mi evolución, mis proyectos y lo que voy construyendo en el camino.</sub>
+
+<br/><br/>
 
 <img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=9B5DE5&text_color=FFFFFF&ring_color=8A2BE2&locale=es" height="170" />
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=FFFFFF&locale=es" height="170" />
+
+<br/>
 
 <img src="https://streak-stats.demolab.com?user=TU_USUARIO&hide_border=true&background=0D1117&ring=C084FC&fire=9B5DE5&currStreakLabel=C084FC&sideLabels=FFFFFF&dates=AAAAAA" />
 
@@ -207,12 +233,18 @@ Análisis de datos y procesamiento de grandes volúmenes de información.
 
 <div align="center">
 
-### 💜 GRACIAS POR VISITAR MI PERFIL
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:171329,50:4C1D95,100:8B5CF6&height=3&section=header" width="70%" />
 
-**LEARN · BUILD · IMPROVE**
+<br/>
+
+### 💜 CADA PROYECTO ES UNA NUEVA OPORTUNIDAD PARA APRENDER.
+
+**CODE · LEARN · CREATE · REPEAT**
 
 <sub>Un paso más cada día. 🚀</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12002F,50:6A00F5,100:C084FC&height=130&section=footer" width="100%" />
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12002F,50:6A00F5,100:C084FC&height=140&section=footer" width="100%" />
 
 </div>
