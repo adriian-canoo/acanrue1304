@@ -6,9 +6,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/🎓_DAW-Estudiante-7B2FF7?style=for-the-badge&labelColor=171329" />
-<img src="https://img.shields.io/badge/💻_SMR-Formación-9B5DE5?style=for-the-badge&labelColor=171329" />
-<img src="https://img.shields.io/badge/🚀_STATUS-Aprendiendo-C084FC?style=for-the-badge&labelColor=171329" />
+<img src="https://img.shields.io/badge/🎓_DAW-Estudiante-7B2FF7?style=for-the-badge&labelColor=171329" /> <img src="https://img.shields.io/badge/💻_SMR-Formación-9B5DE5?style=for-the-badge&labelColor=171329" /> <img src="https://img.shields.io/badge/🚀_STATUS-Aprendiendo-C084FC?style=for-the-badge&labelColor=171329" />
 
 </div>
 
@@ -29,7 +27,7 @@ Me gusta aprender, experimentar y convertir ideas en proyectos. Mi objetivo es s
 <div align="center">
 
 | 🎓 FORMACIÓN | 💻 ENFOQUE | 🔭 FUTURO |
-|:---:|:---:|:---:|
+| ------------ | ---------- | -------- |
 | DAW + SMR | Desarrollo Web | Ciberseguridad e IA |
 
 </div>
@@ -44,7 +42,7 @@ Me gusta aprender, experimentar y convertir ideas en proyectos. Mi objetivo es s
 
 ### 🎨 FRONTEND
 
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,angular,bootstrap&theme=dark" />
 
 ### ⚙️ BACKEND
 
@@ -54,16 +52,17 @@ Me gusta aprender, experimentar y convertir ideas en proyectos. Mi objetivo es s
 
 <img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
 
+<br/>
+
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/phpMyAdmin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white" /> <img src="https://img.shields.io/badge/Relational_Databases-5C4B8A?style=for-the-badge" /> <img src="https://img.shields.io/badge/Database_Design-7B2FF7?style=for-the-badge" />
+
 ### 🛠️ HERRAMIENTAS
 
 <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,wordpress&theme=dark" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/XAMPP-FF6C2C?style=for-the-badge&logo=xampp&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Cloud_Computing-4285F4?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Edge_Computing-7B2FF7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/XAMPP-FF6C2C?style=for-the-badge&logo=xampp&logoColor=white" /> <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" /> <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
 
 </div>
 
@@ -155,7 +154,7 @@ Organizando proyectos y aprendiendo buenas prácticas de desarrollo.
 
 **Bases de datos**
 
-Diseñando estructuras y practicando consultas SQL.
+Diseñando estructuras relacionales, gestionando datos y practicando consultas SQL.
 
 </td>
 </tr>
