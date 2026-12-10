@@ -1,6 +1,14 @@
  <div align="center">
 
-<img src="./perfil-adrian.jpg" width="100%" alt="Adrián Cano Rueda - Perfil de desarrollador" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:12002F,50:6A00F5,100:C084FC&text=ADRIÁN%20CANO%20RUEDA&fontSize=43&fontColor=FFFFFF&stroke=B57BFF&strokeWidth=1&animation=fadeIn&desc=ESTUDIANTE%20DE%20DESARROLLO%20DE%20APLICACIONES%20WEB&descSize=14&descAlignY=65" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=C084FC&center=true&vCenter=true&width=650&lines=Bienvenido+a+mi+perfil+%F0%9F%91%8B;Desarrollo+Web+%7C+Programaci%C3%B3n;Aprendiendo+y+creciendo+cada+d%C3%ADa" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/🎓_DAW-Estudiante-7B2FF7?style=for-the-badge&labelColor=171329" />
+<img src="https://img.shields.io/badge/💻_SMR-Formación-9B5DE5?style=for-the-badge&labelColor=171329" />
+<img src="https://img.shields.io/badge/🚀_STATUS-Aprendiendo-C084FC?style=for-the-badge&labelColor=171329" />
 
 </div>
 
@@ -8,35 +16,31 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2500&pause=800&color=C084FC&center=true&vCenter=true&width=600&lines=ESTUDIANTE+DE+DESARROLLO+WEB;PHP+%7C+LARAVEL+%7C+JAVASCRIPT;LEARN+%E2%80%A2+BUILD+%E2%80%A2+IMPROVE" />
-
-<img src="https://img.shields.io/badge/DAW-ESTUDIANTE-8B5CF6?style=for-the-badge&labelColor=11111B" />
-<img src="https://img.shields.io/badge/SMR-FORMACIÓN-7C3AED?style=for-the-badge&labelColor=11111B" />
-<img src="https://img.shields.io/badge/STATUS-APRENDIENDO-C084FC?style=for-the-badge&labelColor=11111B" />
+## ✦ SOBRE MÍ ✦
 
 </div>
-
-## ✦ 01 · SOBRE MÍ
 
 ¡Hola! Soy **Adrián Cano Rueda**, estudiante de **Desarrollo de Aplicaciones Web (DAW)** en Alcalá la Real.
 
-Mi camino en la informática comenzó con el Grado Medio de **Sistemas Microinformáticos y Redes (SMR)**. Actualmente sigo aprendiendo programación, desarrollo web, bases de datos y nuevas tecnologías.
+Mi aventura tecnológica comenzó con el Grado Medio de **Sistemas Microinformáticos y Redes (SMR)**. Actualmente sigo ampliando mis conocimientos en programación, desarrollo web, bases de datos y nuevas tecnologías.
 
-Me gusta experimentar, resolver problemas y transformar ideas en proyectos. Mi objetivo es seguir creciendo en el mundo tecnológico.
+Me gusta aprender, experimentar y convertir ideas en proyectos. Mi objetivo es seguir creciendo y descubrir hasta dónde puedo llegar en el mundo del desarrollo.
 
 <div align="center">
 
-| 🎓 FORMACIÓN | 💻 ESPECIALIDAD | 🚀 FILOSOFÍA |
+| 🎓 FORMACIÓN | 💻 ENFOQUE | 🔭 FUTURO |
 |:---:|:---:|:---:|
-| DAW + SMR | Desarrollo Web | Aprender siempre |
+| DAW + SMR | Desarrollo Web | Ciberseguridad e IA |
 
 </div>
 
 ---
 
-## ✦ 02 · TECNOLOGÍAS
-
 <div align="center">
+
+## ✦ MI STACK TECNOLÓGICO ✦
+
+*Tecnologías y herramientas con las que trabajo y sigo aprendiendo.*
 
 ### 🎨 FRONTEND
 
@@ -50,43 +54,55 @@ Me gusta experimentar, resolver problemas y transformar ideas en proyectos. Mi o
 
 <img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
 
-### 🛠️ HERRAMIENTAS Y ENTORNO
+### 🛠️ HERRAMIENTAS
 
 <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,wordpress&theme=dark" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" />
+<img src="https://img.shields.io/badge/XAMPP-FF6C2C?style=for-the-badge&logo=xampp&logoColor=white" />
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 <img src="https://img.shields.io/badge/Cloud_Computing-4285F4?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Edge_Computing-8B5CF6?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Edge_Computing-7B2FF7?style=for-the-badge" />
 
 </div>
 
 ---
 
-## ✦ 03 · FORMACIÓN ACADÉMICA
+<div align="center">
+
+## ✦ FORMACIÓN ACADÉMICA ✦
+
+</div>
 
 <table>
 <tr>
-<td width="65" align="center">🎓</td>
+<td width="65">
+
+🎓
+
+</td>
 <td>
 
 **GRADO SUPERIOR · DESARROLLO DE APLICACIONES WEB**
 
-DAW · Actualmente cursando · Alcalá la Real
+<sub>DAW · Actualmente cursando · Alcalá la Real</sub>
 
-Programación, desarrollo frontend y backend, bases de datos y aplicaciones web.
+Desarrollo frontend y backend, programación, bases de datos y aplicaciones web.
 
 </td>
 </tr>
 <tr>
-<td align="center">💻</td>
+<td>
+
+💻
+
+</td>
 <td>
 
 **GRADO MEDIO · SISTEMAS MICROINFORMÁTICOS Y REDES**
 
-SMR · Formación completada
+<sub>SMR · Formación completada</sub>
 
 Sistemas operativos, redes, hardware, mantenimiento y administración de equipos.
 
@@ -96,76 +112,94 @@ Sistemas operativos, redes, hardware, mantenimiento y administración de equipos
 
 ---
 
-## ✦ 04 · EN QUÉ ESTOY TRABAJANDO
-
 <div align="center">
 
-<img src="https://img.shields.io/badge/01-PHP%20%26%20LARAVEL-777BB4?style=for-the-badge&logo=laravel&logoColor=white" />
-<img src="https://img.shields.io/badge/02-JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-
-<img src="https://img.shields.io/badge/03-MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/04-GIT%20%26%20GITHUB-F05032?style=for-the-badge&logo=github&logoColor=white" />
+## ✦ EN MI CAMINO DE APRENDIZAJE ✦
 
 </div>
 
-- Desarrollo y personalización de páginas web.
-- Aprendizaje de Laravel y programación backend.
-- Práctica de JavaScript y Java.
-- Diseño y gestión de bases de datos SQL.
-- Control de versiones con Git y GitHub.
-- Administración básica de sistemas Linux.
-
----
-
-## ✦ 05 · OBJETIVOS DE FUTURO
-
-<div align="center">
-
 <table>
 <tr>
-<td align="center" width="33%">
+<td align="center" width="50%">
 
-### 🔐
+<img src="https://img.shields.io/badge/01-PHP%20%26%20LARAVEL-777BB4?style=for-the-badge&logo=laravel&logoColor=white" />
 
-**CIBERSEGURIDAD**
+**Desarrollo Backend**
 
-Protección de sistemas, redes y seguridad informática.
-
-</td>
-<td align="center" width="33%">
-
-### 🤖
-
-**INTELIGENCIA ARTIFICIAL**
-
-Machine Learning y tecnologías inteligentes.
+Construyendo una base sólida para desarrollar aplicaciones web dinámicas.
 
 </td>
-<td align="center" width="33%">
+<td align="center" width="50%">
 
-### 📊
+<img src="https://img.shields.io/badge/02-JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 
-**BIG DATA**
+**Desarrollo Frontend**
 
-Análisis y procesamiento de datos.
+Mejorando mis habilidades para crear interfaces web interactivas.
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+<img src="https://img.shields.io/badge/03-GIT%20%26%20GITHUB-F05032?style=for-the-badge&logo=github&logoColor=white" />
+
+**Control de versiones**
+
+Organizando proyectos y aprendiendo buenas prácticas de desarrollo.
+
+</td>
+<td align="center">
+
+<img src="https://img.shields.io/badge/04-MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+
+**Bases de datos**
+
+Diseñando estructuras y practicando consultas SQL.
 
 </td>
 </tr>
 </table>
 
+---
+
+<div align="center">
+
+## ✦ MIRANDO AL FUTURO ✦
+
+*Hay mucho más por descubrir.*
+
+<br/>
+
+<img src="https://img.shields.io/badge/🔐_CIBERSEGURIDAD-000000?style=for-the-badge&labelColor=6A00F5" />
+
+Seguridad informática, redes, protección de sistemas y hacking ético.
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/🤖_INTELIGENCIA_ARTIFICIAL-000000?style=for-the-badge&labelColor=8A2BE2" />
+
+Inteligencia artificial, Machine Learning y nuevas aplicaciones tecnológicas.
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/📊_BIG_DATA-000000?style=for-the-badge&labelColor=B57BFF" />
+
+Análisis de datos y procesamiento de grandes volúmenes de información.
+
 </div>
 
 ---
 
-## ✦ 06 · GITHUB ANALYTICS
-
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=9333EA&text_color=FFFFFF&locale=es" height="170" />
+## ✦ GITHUB ACTIVITY ✦
+
+<img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=9B5DE5&text_color=FFFFFF&ring_color=8A2BE2&locale=es" height="170" />
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=FFFFFF&locale=es" height="170" />
 
-<img src="https://streak-stats.demolab.com?user=TU_USUARIO&hide_border=true&background=0D1117&ring=C084FC&fire=9333EA&currStreakLabel=C084FC&sideLabels=FFFFFF&dates=AAAAAA" />
+<img src="https://streak-stats.demolab.com?user=TU_USUARIO&hide_border=true&background=0D1117&ring=C084FC&fire=9B5DE5&currStreakLabel=C084FC&sideLabels=FFFFFF&dates=AAAAAA" />
 
 </div>
 
@@ -173,9 +207,11 @@ Análisis y procesamiento de datos.
 
 <div align="center">
 
-### ⚡ CODE · LEARN · CREATE · REPEAT
+### 💜 GRACIAS POR VISITAR MI PERFIL
 
-**UN PASO MÁS CADA DÍA.**
+**LEARN · BUILD · IMPROVE**
+
+<sub>Un paso más cada día. 🚀</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:12002F,50:6A00F5,100:C084FC&height=130&section=footer" width="100%" />
 
