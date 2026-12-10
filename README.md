@@ -55,7 +55,6 @@ Me gusta aprender, experimentar y convertir ideas en proyectos. Mi objetivo es s
 ### 🛠️ HERRAMIENTAS
 
 <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,wordpress&theme=dark" />
-<img src="https://cdn.simpleicons.org/xampp/FB7A24" width="48" height="48" />
 
 </div>
 
@@ -200,26 +199,6 @@ Diseñando estructuras relacionales, gestionando datos y practicando consultas S
 </td>
 </tr>
 </table>
-
----
-
-<div align="center">
-
-## ✦ 06 · MI ACTIVIDAD EN GITHUB ✦
-
-<sub>Mi progreso, contribuciones y lenguajes de programación.</sub>
-
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=9B5DE5&text_color=FFFFFF&locale=es&rank_icon=github" width="49%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=FFFFFF&locale=es" width="41%" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=TU_USUARIO&bg_color=0D1117&color=C084FC&line=9B5DE5&point=C084FC&area=true&hide_border=true" width="95%" />
-
-</div>
 
 ---
 
